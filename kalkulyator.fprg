@@ -1,0 +1,210 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="kalkulyator"/>
+        <attribute name="authors" value="user"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-07 08:22:21 "/>
+        <attribute name="created" value="dXNlcjtIT01FLVBDOzIwMjYtMTItMDc7IjA1OjE1OjQyICI7MjEyOA=="/>
+        <attribute name="edited" value="dXNlcjtIT01FLVBDOzIwMjYtMTItMDc7IjA4OjIyOjIxICI7MTsyMjM0"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="tanlov, amallarSoni, xatolarSoni, x, y, ekub, ekuk, qoldiq" type="Integer" array="False" size=""/>
+            <assign variable="amallarSoni" expression="0"/>
+            <assign variable="xatolarSoni" expression="0"/>
+            <declare name="a, b, temp, i, n, natija" type="Real" array="False" size=""/>
+            <do expression="tanlov !=0">
+                <output expression="&quot;1.qoshish&quot;" newline="True"/>
+                <output expression="&quot;2.ayirish&quot;" newline="True"/>
+                <output expression="&quot;3.ko'paytirish&quot;" newline="True"/>
+                <output expression="&quot;4.bo'lish&quot;" newline="True"/>
+                <output expression="&quot;5.daraja&quot;" newline="True"/>
+                <output expression="&quot;6.kvadrat ildiz&quot;" newline="True"/>
+                <output expression="&quot;7.faktorial&quot;" newline="True"/>
+                <output expression="&quot;8.butun bo'linma va qoldiq&quot;" newline="True"/>
+                <output expression="&quot;9. EKUB va EKUK&quot;" newline="True"/>
+                <output expression="&quot;10.foiz&quot;" newline="True"/>
+                <output expression="&quot;0.chiqish va statistika&quot;" newline="True"/>
+                <input variable="tanlov"/>
+                <if expression="tanlov==1">
+                    <then>
+                        <input variable="a"/>
+                        <input variable="b"/>
+                        <output expression="a+b" newline="True"/>
+                        <assign variable="amallarSoni" expression="amallarSoni+1"/>
+                    </then>
+                    <else>
+                        <if expression="tanlov==2">
+                            <then>
+                                <input variable="a"/>
+                                <input variable="b"/>
+                                <output expression="a-b" newline="True"/>
+                                <assign variable="amallarSoni" expression="amallarSoni+1"/>
+                            </then>
+                            <else>
+                                <if expression="tanlov==3">
+                                    <then>
+                                        <input variable="a"/>
+                                        <input variable="b"/>
+                                        <output expression="a*b" newline="True"/>
+                                        <assign variable="amallarSoni" expression="amallarSoni+1"/>
+                                    </then>
+                                    <else>
+                                        <if expression="tanlov==4">
+                                            <then>
+                                                <input variable="a"/>
+                                                <input variable="b"/>
+                                                <if expression="b==0">
+                                                    <then>
+                                                        <output expression="&quot;nolga bo'lish mumkin emas!&quot;" newline="True"/>
+                                                        <assign variable="xatolarSoni" expression="xatolarSoni+1"/>
+                                                    </then>
+                                                    <else>
+                                                        <output expression="a/b" newline="True"/>
+                                                        <assign variable="amallarSoni" expression="amallarSoni+1"/>
+                                                    </else>
+                                                </if>
+                                            </then>
+                                            <else>
+                                                <if expression="tanlov==5">
+                                                    <then>
+                                                        <input variable="a"/>
+                                                        <input variable="temp"/>
+                                                        <if expression="int (temp)==temp&amp;&amp;temp&gt;=0">
+                                                            <then>
+                                                                <assign variable="n" expression="temp"/>
+                                                                <assign variable="natija" expression="1"/>
+                                                                <for variable="i" start="1" end="n" direction="inc" step="1">
+                                                                    <assign variable="natija" expression="natija*a"/>
+                                                                    <output expression="natija" newline="True"/>
+                                                                    <assign variable="amallarSoni" expression="amallarSoni+1"/>
+                                                                </for>
+                                                            </then>
+                                                            <else>
+                                                                <output expression="&quot;xato: daraja butun va manfiy bo'lmasligi kerak&quot;" newline="True"/>
+                                                            </else>
+                                                        </if>
+                                                    </then>
+                                                    <else>
+                                                        <if expression="tanlov==6">
+                                                            <then>
+                                                                <input variable="a"/>
+                                                                <if expression="a&lt;0">
+                                                                    <then>
+                                                                        <output expression="&quot;xato: manfiy sondan ildiz chiqmaydi&quot;" newline="True"/>
+                                                                        <assign variable="xatolarSoni" expression="xatolarSoni+1"/>
+                                                                    </then>
+                                                                    <else>
+                                                                        <output expression="Sqrt(a)" newline="True"/>
+                                                                        <assign variable="amallarSoni" expression="amallarSoni+1"/>
+                                                                    </else>
+                                                                </if>
+                                                            </then>
+                                                            <else>
+                                                                <if expression="tanlov==7">
+                                                                    <then>
+                                                                        <input variable="temp"/>
+                                                                        <if expression="int (temp) == temp&amp;&amp;temp&gt;=0 &amp;&amp; temp&gt;=20">
+                                                                            <then>
+                                                                                <assign variable="n" expression="temp"/>
+                                                                                <assign variable="natija" expression="1"/>
+                                                                                <for variable="i" start="1" end="n" direction="inc" step="1">
+                                                                                    <assign variable="natija" expression="natija*1"/>
+                                                                                </for>
+                                                                                <output expression="natija" newline="True"/>
+                                                                                <assign variable="amallarSoni" expression="amallarSoni+1"/>
+                                                                            </then>
+                                                                            <else>
+                                                                                <output expression="&quot;xato: son 0 dan 20gacha butun son bolishi kk&quot;" newline="True"/>
+                                                                                <assign variable="xatolarSoni" expression="xatolarSoni+1"/>
+                                                                            </else>
+                                                                        </if>
+                                                                    </then>
+                                                                    <else>
+                                                                        <if expression="tanlov==8">
+                                                                            <then>
+                                                                                <input variable="a"/>
+                                                                                <input variable="b"/>
+                                                                                <if expression="int(a) ==a &amp;&amp; int(b) ==b &amp;&amp; b!=0">
+                                                                                    <then>
+                                                                                        <assign variable="x" expression="a"/>
+                                                                                        <assign variable="y" expression="b"/>
+                                                                                        <output expression="&quot;butun bolinma: &quot; &amp; int (x/y)" newline="True"/>
+                                                                                        <output expression="&quot;qoldiq: &quot; &amp; (x%y)" newline="True"/>
+                                                                                        <assign variable="amallarSoni" expression="amallarSoni+1"/>
+                                                                                    </then>
+                                                                                    <else>
+                                                                                        <output expression="&quot;xato: sonlar butun bolishi va b nol bo'lmasligi kerak&quot;" newline="True"/>
+                                                                                        <assign variable="xatolarSoni" expression="xatolarSoni+1"/>
+                                                                                    </else>
+                                                                                </if>
+                                                                            </then>
+                                                                            <else>
+                                                                                <if expression="tanlov==9">
+                                                                                    <then>
+                                                                                        <input variable="a"/>
+                                                                                        <input variable="b"/>
+                                                                                        <if expression="int (a) == a&amp;&amp; int (b)== b &amp;&amp; a&gt;0 &amp;&amp; b&gt;0">
+                                                                                            <then>
+                                                                                                <assign variable="x" expression="a"/>
+                                                                                                <assign variable="y" expression="b"/>
+                                                                                                <while expression="y!=0">
+                                                                                                    <assign variable="qoldiq" expression="x % y"/>
+                                                                                                    <assign variable="x" expression="y"/>
+                                                                                                    <assign variable="y" expression="qoldiq"/>
+                                                                                                </while>
+                                                                                                <assign variable="ekub" expression="x"/>
+                                                                                                <output expression="&quot;ekub: &quot; &amp; ekub" newline="True"/>
+                                                                                                <output expression="&quot;ekuk: &quot; &amp; ((a*b)/ekub)" newline="True"/>
+                                                                                                <assign variable="amallarSoni" expression="amallarSoni+1"/>
+                                                                                            </then>
+                                                                                            <else>
+                                                                                                <output expression="&quot;xato: sonlar musbat va butun bolishi kerak&quot;" newline="True"/>
+                                                                                                <assign variable="xatolarSoni" expression="xatolarSoni+1"/>
+                                                                                            </else>
+                                                                                        </if>
+                                                                                    </then>
+                                                                                    <else>
+                                                                                        <if expression="tanlov==10">
+                                                                                            <then>
+                                                                                                <input variable="a"/>
+                                                                                                <input variable="b"/>
+                                                                                                <output expression="(a*b) / 100" newline="True"/>
+                                                                                                <assign variable="amallarSoni" expression="amallarSoni+1"/>
+                                                                                            </then>
+                                                                                            <else>
+                                                                                                <if expression="tanlov!=0">
+                                                                                                    <then>
+                                                                                                        <output expression="&quot;xato: bunday menyu mavjud emas&quot;" newline="True"/>
+                                                                                                        <assign variable="xatolarSoni" expression="xatolarSoni+1"/>
+                                                                                                    </then>
+                                                                                                    <else/>
+                                                                                                </if>
+                                                                                            </else>
+                                                                                        </if>
+                                                                                    </else>
+                                                                                </if>
+                                                                            </else>
+                                                                        </if>
+                                                                    </else>
+                                                                </if>
+                                                            </else>
+                                                        </if>
+                                                    </else>
+                                                </if>
+                                            </else>
+                                        </if>
+                                    </else>
+                                </if>
+                            </else>
+                        </if>
+                    </else>
+                </if>
+            </do>
+            <output expression="&quot;Jami bajarilgan amallar: &quot; &amp; amallarSoni" newline="True"/>
+            <output expression="&quot;Xatolar soni: &quot; &amp; xatolarSoni" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
